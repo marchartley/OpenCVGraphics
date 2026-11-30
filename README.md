@@ -40,11 +40,12 @@ To run the program, execute the `main()` function in your Python environment. Th
 python3 main.py  
 ```
 
-## Application Details
+Or try the 3D example
+```python
+python3 test3d.py
+``` 
 
-- **Graphic**: A class to encapsulate image data, allowing transformations and effects to be applied easily.
-- **SceneRender**: Manages the rendering of multiple layers, such as backgrounds, images, and text, into a single output scene.
-- The application window will display the resulting graphical manipulations in real-time. The rendering stack includes a background canvas, a real-time webcam feed with effects, and an overlaid image.
+![Output example on Ubuntu 26.04LTS](preview-3D.png "Output example on Ubuntu 26.04LTS")
 
 ## Exiting the Application
 
@@ -57,3 +58,9 @@ This project has no ambition to be used for more than education purposes. Howeve
 ## License
 
 This project is released under the MIT License. See the [LICENSE](LICENSE) file for more details.
+
+
+
+# Have fun on your coding journey
+
+<a href="https://www.buymeacoffee.com/marchartley" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
